@@ -1,0 +1,47 @@
+[
+  {
+    "id": "a5d1b15f-9676-4c24-815f-f0a27f68802f",
+    "title": "As It Was",
+    "artist": "Harry Styles",
+    "genre": "Pop",
+    "durationSec": 167,
+    "createdAt": "2026-12-17T06:18:02.561Z",
+    "updatedAt": "2026-12-17T06:18:02.561Z"
+  },
+  {
+    "id": "32a04c90-b5ec-4cef-b56e-faaf929e6055",
+    "title": "Watermelon Sugar",
+    "artist": "Harry Styles",
+    "genre": "Pop",
+    "durationSec": 174,
+    "createdAt": "2026-12-17T06:18:02.561Z",
+    "updatedAt": "2026-12-17T06:18:02.561Z"
+  },
+  {
+    "id": "3184569a-85c5-42c8-a698-e1aeaa6160e4",
+    "title": "Dreams",
+    "artist": "Fleetwood Mac",
+    "genre": "Rock",
+    "durationSec": 257,
+    "createdAt": "2026-12-17T06:18:02.561Z",
+    "updatedAt": "2026-12-17T06:18:02.561Z"
+  },
+  {
+    "id": "1060859f-20f7-47a7-b77b-e7fd575383fb",
+    "title": "Yellow",
+    "artist": "Coldplay",
+    "genre": "Alternative",
+    "durationSec": 269,
+    "createdAt": "2026-12-17T06:18:02.561Z",
+    "updatedAt": "2026-12-17T06:18:02.561Z"
+  },
+  {
+    "id": "c1fc097e-8006-43c0-8496-85e9f38b233c",
+    "title": "Levitating",
+    "artist": "Dua Lipa",
+    "genre": "Pop",
+    "durationSec": 203,
+    "createdAt": "2026-12-17T06:18:02.561Z",
+    "updatedAt": "2026-12-17T06:18:02.561Z"
+  }
+]
